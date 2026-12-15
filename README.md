@@ -16,7 +16,7 @@ If you don't already have Antigravity installed:
    - **Windows**: Run the `.exe` setup wizard and follow the prompts.
    - **Linux**: Extract the `.tar.gz` archive and run `./Antigravity`.
 3. Launch **Antigravity** and click **Sign In** to authenticate with your Google account.
-4. Please make sure you have Google AI Pro on your Google account for adequate token credits.
+4. Please make sure you have **Google AI Pro** on your Google account for adequate token credits.
 
 ---
 
