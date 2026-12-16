@@ -46,11 +46,19 @@ which uvx
 The free [`mcp-server-linkedin`](https://pypi.org/project/mcp-server-linkedin/) package runs locally on your machine using your own browser session (via Patchright Chromium).
 
 ### Option A: Using the Antigravity UI
-1. Open **Antigravity**.
-2. In the agent panel / sidebar, open the menu (`...`) or **Skills & Customizations** → **MCP Servers** → **Manage MCP Servers**.
-3. Click **View raw config** (this opens `~/.gemini/config/mcp_config.json`).
+Depending on which Antigravity surface you are using:
 
-### Option B: Edit the Config File Directly
+- **Antigravity App:**
+  1. Click **Customizations** in the left navigation.
+  2. Open the **Installed** tab and scroll down to the **MCP Servers** section.
+  3. Add a server directly, or click **Copy Config File Path** in the section header to open `~/.gemini/config/mcp_config.json`.
+- **Antigravity IDE:**
+  1. Click the **`...`** (More Actions) menu at the top of the panel → **MCP Servers** → **Manage MCP Servers**.
+  2. Click **View raw config** (opens `~/.gemini/config/mcp_config.json`).
+- **Antigravity CLI (`agy`):**
+  - Run `/mcp` inside the CLI prompt (or `agy mcp` in your terminal).
+
+### Option B: Edit the Config File Directly (Works Everywhere)
 Open (or create) one of these files:
 - **Global (available in all workspaces):** `~/.gemini/config/mcp_config.json`
 - **Project-local (only for one repo):** `.agents/mcp_config.json`
